@@ -6,7 +6,7 @@
 /*   By: psmolin <psmolin@student.42heilbronn.de    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/11 12:51:32 by psmolin           #+#    #+#             */
-/*   Updated: 2025/12/09 20:42:11 by psmolin          ###   ########.fr       */
+/*   Updated: 2025/12/22 13:43:04 by psmolin          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,7 @@ void	printElement(const T &element)
 {
 	std::cout << element << " ";
 }
+
 void	doubleValue(double &value)
 {
 	value = value + value;
